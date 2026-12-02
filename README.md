@@ -1,4 +1,4 @@
-# Giast SubScript — Video Transcript Downloader for Substack
+# Giast SubScript - Video Transcript Downloader for Substack
 
 **Extract and download clean `.txt` transcripts from Substack videos, podcasts, and live streams — 100% locally in your browser.**
 
