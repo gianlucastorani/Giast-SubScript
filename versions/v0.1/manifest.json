@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Substack Transcript Downloader",
+  "version": "1.0.0",
+  "description": "Inserisce un pulsante nei post video/audio di Substack per scaricare la trascrizione pulita in formato .txt.",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.substack.com/*",
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
