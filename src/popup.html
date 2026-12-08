@@ -13,7 +13,7 @@
       <div class="title-group">
         <div class="title-row">
           <h1 class="app-name">Giast SubScript</h1>
-          <span id="app-version" class="version-badge">v0.2.1</span>
+          <span id="app-version" class="version-badge">v0.3</span>
         </div>
         <p class="app-subtitle">Video Transcript Downloader for Substack</p>
       </div>
@@ -21,10 +21,19 @@
 
     <section class="info-card">
       <p class="info-text">
-        Apri un singolo post video/podcast su Substack oppure una pagina elenco/dirette
-        (es. <code>/dirette</code>, <code>/live</code>, <code>/video</code>, <code>/podcast</code>)
-        e clicca su <strong>Scarica Trascrizione</strong> per salvare il file <code>.txt</code> pulito in locale.
+        Su qualsiasi post video/podcast o pagina elenco Substack (anche su <strong>dominio personalizzato</strong>),
+        scarica il file <code>.md</code> pronto per Obsidian/Notion o clicca <strong>Copia</strong> per incollarlo subito nei tuoi tool AI.
       </p>
+    </section>
+
+    <section class="settings-card" aria-label="Opzioni formato">
+      <label class="checkbox-row" for="include-timestamps">
+        <input type="checkbox" id="include-timestamps" class="checkbox-input">
+        <span class="checkbox-custom" aria-hidden="true"></span>
+        <span class="checkbox-label">
+          Includi timestamp <span class="checkbox-hint">(es. [02:15])</span>
+        </span>
+      </label>
     </section>
 
     <nav class="links-section" aria-label="Link autore e supporto">

@@ -14,6 +14,10 @@ Desktop.ini
 *.pem
 *.crx
 
+# File e appunti di lavoro locali (non pubblicati su GitHub)
+To Do.txt
+Altro/
+
 # Dipendenze e file temporanei eventuali
 node_modules/
 npm-debug.log*

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giast SubScript</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup-container">
+    <header class="header">
+      <img src="icons/icon48.png" alt="Giast SubScript logo" class="logo" width="36" height="36">
+      <div class="title-group">
+        <div class="title-row">
+          <h1 class="app-name">Giast SubScript</h1>
+          <span id="app-version" class="version-badge">v0.3</span>
+        </div>
+        <p class="app-subtitle">Video Transcript Downloader for Substack</p>
+      </div>
+    </header>
+
+    <section class="info-card">
+      <p class="info-text">
+        Su qualsiasi post video/podcast o pagina elenco Substack (anche su <strong>dominio personalizzato</strong>),
+        scarica il file <code>.md</code> pronto per Obsidian/Notion o clicca <strong>Copia</strong> per incollarlo subito nei tuoi tool AI.
+      </p>
+    </section>
+
+    <section class="settings-card" aria-label="Opzioni formato">
+      <label class="checkbox-row" for="include-timestamps">
+        <input type="checkbox" id="include-timestamps" class="checkbox-input">
+        <span class="checkbox-custom" aria-hidden="true"></span>
+        <span class="checkbox-label">
+          Includi timestamp <span class="checkbox-hint">(es. [02:15])</span>
+        </span>
+      </label>
+    </section>
+
+    <nav class="links-section" aria-label="Link autore e supporto">
+      <a id="author-link" class="action-link" href="https://www.giast.com" target="_blank" rel="noopener noreferrer">
+        <span class="link-label">🌐 Sito dell'autore</span>
+        <span class="link-domain">giast.com ↗</span>
+      </a>
+      <a id="donation-link" class="action-link action-link--donate" href="https://www.paypal.biz/gianlucastorani" target="_blank" rel="noopener noreferrer">
+        <span class="link-label">☕ Supporta il progetto</span>
+        <span class="link-domain">Dona ↗</span>
+      </a>
+    </nav>
+
+    <footer class="footer">
+      <p class="disclaimer">Independent tool, not affiliated with Substack Inc.</p>
+    </footer>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
