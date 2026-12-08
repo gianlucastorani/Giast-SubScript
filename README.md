@@ -42,7 +42,7 @@ It adds one-click **Download (`.md`)** and **Copy to Clipboard** buttons to Subs
 │   ├── popup.html            # Extension dark-theme popup markup
 │   ├── popup.css             # Popup styles
 │   └── popup.js              # Popup settings (timestamps) & configurable links
-├── versions/                 # Version archive & release packages
+├── Releases/                 # Version archive & release packages
 │   ├── v0.1/                 # Archived v0.1 (single post downloader)
 │   ├── v0.2/                 # Archived v0.2 (archive/live cards & popup)
 │   ├── v0.2.1/               # Archived v0.2.1 (MIT license & final icons)
